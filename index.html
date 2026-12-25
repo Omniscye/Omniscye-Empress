@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Omniscye / Empress: R.E.P.O. mods, downloadable releases, and cinematic Shorts.">
+<meta name="theme-color" content="#100d14"><title>Omniscye | Empress Studio</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="catalog.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<header><nav class="shell"><a class="brand" href="#top"><span class="mark">E</span><span>OMNISCYE<small>EMPRESS STUDIO</small></span></a><div class="navlinks"><a href="#mods">Mods</a><a href="#shorts">Shorts</a><a href="https://github.com/Omniscye">GitHub ↗</a></div></nav></header>
+<main id="top">
+<section class="hero shell"><div class="hero-copy"><p class="eyebrow"><span></span> INDEPENDENT GAME MODDING</p><h1>BUILD.<br>BREAK.<br><em>REIMAGINE.</em></h1><p class="lede">New worlds, smarter enemies and entirely new ways to play R.E.P.O. Discover the latest Empress creations from Omniscye.</p><div class="actions"><a class="btn primary" href="#mods">Explore the mods <span>↓</span></a><a class="btn secondary" href="#shorts">Watch the Shorts <span>↗</span></a></div></div><div class="hero-art" aria-hidden="true"><div class="orbit a"></div><div class="orbit b"></div><div class="orbit c"></div><div class="grid-art"></div><div class="core"><div></div></div><span class="artlabel">EMPRESS // SYSTEM ONLINE</span><span class="crosshair">+</span></div></section>
+<section class="metricbar shell" aria-label="Portfolio statistics"><div><strong id="modTotal">21</strong><span>Active R.E.P.O. mods</span></div><div><strong id="downloadTotal">1.36M</strong><span>Active mod downloads</span></div><div><strong id="videoTotal">67K</strong><span>Most-viewed featured Short</span></div></section>
+<section id="mods" class="section shell"><div class="sectionheading"><div><p class="eyebrow">01 / THUNDERSTORE  •  R.E.P.O.</p><h2>Active projects</h2><p>Official downloads for the Omniscye team. Deprecated listings are excluded.</p></div><a class="textlink" href="https://thunderstore.io/c/repo/p/Omniscye/">View Thunderstore ↗</a></div>
+<div class="toolbar"><label class="search"><span aria-hidden="true">⌕</span><input id="query" type="search" placeholder="Find a mod..." aria-label="Search mods" autocomplete="off"></label><label><span class="sr-only">Sort mods</span><select id="sort"><option value="recent">Recently updated</option><option value="downloads">Most downloaded</option><option value="name">Name A–Z</option></select></label></div><div id="filters" class="filters" aria-label="Filter by category"></div><p id="resultCount" aria-live="polite"></p><div class="cards" id="modGrid"></div>
+<noscript><p>JavaScript is required for the interactive catalog. <a href="https://thunderstore.io/c/repo/p/Omniscye/">View the active packages directly on Thunderstore.</a></p></noscript></section>
+<section id="shorts" class="section shell"><div class="sectionheading"><div><p class="eyebrow">02 / EMPRESS CINEMATICS</p><h2>Beyond the game.</h2><p>Original Empress adventures, action sequences and cinematic shorts.</p></div><a class="textlink" href="https://www.youtube.com/@Omniscye/shorts">Watch all Shorts ↗</a></div>
+<div id="featuredVideo"></div><div class="video-controls"><label><span class="sr-only">Sort Shorts</span><select id="videoSort"><option value="recent">Latest Shorts</option><option value="views">Most viewed</option></select></label><button class="btn secondary small" id="moreVideos">Show all Shorts</button></div><div class="videos" id="videoGrid"></div></section>
+</main>
+<footer class="shell"><div class="footbrand"><span class="mark">E</span><p><b>OMNISCYE</b><br><small>EMPRESS STUDIO</small></p></div><div><a href="https://thunderstore.io/c/repo/p/Omniscye/">Thunderstore</a><a href="https://www.youtube.com/@Omniscye/shorts">YouTube</a><a href="https://github.com/Omniscye">GitHub</a></div><p class="stamp">Mod catalog: <span id="modDate"></span><br>Video views captured: <span id="videoDate"></span></p></footer>
+</body></html>
